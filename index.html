@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constellia Directory | Brought to you by Awesome Hawsome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="main-container">
+    <div class="realdiv">
+      <img src="LightTitle.png" style="width: 90%; height: auto;">
+      <h1>Search Data</h1>
+      <form id="search-form">
+        <input type="text" id="search-input" placeholder="Enter Full Name" required list="name-list">
+        <datalist id="name-list"></datalist>
+        <button type="submit">Search</button>
+      </form>
+      <div id="search-result"></div>
+    </div>
+    <div class="items-grid-container">
+      <h2>All Items</h2>
+      <div class="category-filter">
+        <label for="category-select">Category:</label>
+        <select id="category-select">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+      <div id="items-grid" class="items-grid"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
